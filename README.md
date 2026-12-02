@@ -30,9 +30,9 @@ For the 2-D Ising model the exact values are β = 1/8 = 0.125 and T_c ≈ 2.269 
 | Lattice size N | 100 × 100 |
 | Iterations per temperature | 10⁷ single-spin updates |
 | Magnetic field B | 0 |
-| Temperature range | 2.2 to 2.265 |
+| Temperature range | 2.2 to 2.269 |
 | Temperature points | 40 |
-| T_c used for the fit | 2.269 |
+| T_c used for the fit | 2.265 |
 
 Units are chosen so that J = k_B = 1. All parameters can be changed at the bottom of the script.
 
